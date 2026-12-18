@@ -19,6 +19,7 @@ export const sources = {
  */
 export const manual = [
   'cyole',
+  'cyole-cloudflare',
   'cyole-create-pr',
   'cyole-query',
   'cyole-repo-security',

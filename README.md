@@ -29,6 +29,7 @@ Manually maintained with preferred tools, setup conventions, and workflows.
 | Skill | Description |
 |-------|-------------|
 | [cyole](skills/cyole) | Cyole's preferences and best practices for app/library projects (eslint, pnpm, vitest, vue, etc.) |
+| [cyole-cloudflare](skills/cyole-cloudflare) | Manage Cloudflare domains/DNS/SSL/cache, R2, D1, KV, Workers, Pages, Tunnels, and Images via the unified `cf` CLI (v1.1.0+) |
 | [cyole-create-pr](skills/cyole-create-pr) | Open reviewable PRs: Conventional Commits title, evidence-based body, before/after screenshots via `gh --attach` (adapted from [moeru-ai/airi](https://github.com/moeru-ai/airi/blob/main/.agents/skills/create-pr/SKILL.md)) |
 | [cyole-query](skills/cyole-query) | Interview the user about a plan or decision in rounds via the agent's question tool until reaching shared understanding (adapted from [mattpocock/skills](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md)) |
 | [cyole-repo-security](skills/cyole-repo-security) | Audit, harden, and triage GitHub repository and organization security: Actions workflows, secrets and environments, repo and org rulesets, member/collaborator permissions, 2FA/PAT/OAuth policies, npm Trusted Publishing (OIDC) branch binding, supply-chain defaults, and stolen-token workflow exfiltration incidents |
